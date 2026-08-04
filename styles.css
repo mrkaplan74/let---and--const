@@ -482,7 +482,7 @@ section {
     border: 1px solid var(--gray-200);
 }
 
-.use-case-card h4 {
+.use-case-card h3 {
     font-size: 20px;
     font-weight: 700;
     color: var(--dark);
@@ -749,7 +749,7 @@ section {
     gap: 40px;
 }
 
-.footer-column h5 {
+.footer-column h3 {
     color: var(--white);
     font-weight: 700;
     margin-bottom: 16px;
